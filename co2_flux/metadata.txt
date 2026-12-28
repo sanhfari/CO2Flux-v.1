@@ -27,6 +27,6 @@ tags=remote sensing, landsat, carbon, co2, co2 flux, ndvi, pri, vegetation, rast
 category=Raster
 icon=icon.png
 hasProcessingProvider=no
-experimental=True
+experimental=False
 deprecated=False
 server=False
