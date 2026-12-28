@@ -1,0 +1,32 @@
+[general]
+name=CO2 FLUX
+qgisMinimumVersion=3.0
+description=Calculates the CO2flux index (forest carbon sequestration) from Landsat 8 images, with optional TOA or DOS1 correction.
+version=0.2
+author=Sandro Faria; Pedro Ferreira Lage
+email=sandro.faria@ifsudestemg.edu.br; pedroferreiralage@gmail.com
+
+about=[English] CO2 FLUX calculates NDVI, PRI, sPRI and the CO2flux index (NDVI x sPRI) from Landsat 8 bands 2, 3, 4 and 5. It accepts bands already in reflectance, or converts Level-1 bands using the scene's MTL file: top-of-atmosphere (TOA) reflectance, with or without sun angle correction, or DOS1. The result is a dimensionless, relative indicator of carbon uptake by vegetation; it does not measure CO2 flux in physical units.
+    [Português] O CO2 FLUX calcula o NDVI, o PRI, o sPRI e o índice CO2flux (NDVI x sPRI) a partir das bandas 2, 3, 4 e 5 do Landsat 8. Aceita bandas já em reflectância ou converte bandas de Nível 1 com o arquivo MTL da cena: reflectância no topo da atmosfera (TOA), com ou sem correção do ângulo solar, ou DOS1. O resultado é um indicador adimensional e relativo da captura de carbono pela vegetação; não mede o fluxo de CO2 em unidades físicas.
+    Reference / Referência: Lage and Faria (2025), https://doi.org/10.3895/rbgeo.v13n2.19772
+
+changelog=0.2
+    - TOA reflectance, with or without sun angle correction, and DOS1 / Reflectância TOA, com ou sem correção do ângulo solar, e DOS1
+    - Reads the Landsat MTL metadata file / Leitura do arquivo de metadados MTL do Landsat
+    - Image background is treated as NoData / Fundo da imagem tratado como NoData
+    - New icon / Novo ícone
+    - Results are added to the project / Resultados adicionados ao projeto
+    - New dialog and bilingual documentation / Nova janela e documentação bilíngue
+    0.1
+    - First version / Primeira versão
+
+tracker=https://github.com/sanhfari/CO2Flux-v.1/issues
+repository=https://github.com/sanhfari/CO2Flux-v.1
+homepage=https://github.com/sanhfari/CO2Flux-v.1
+tags=remote sensing, landsat, carbon, co2, co2 flux, ndvi, pri, vegetation, raster
+category=Raster
+icon=icon.png
+hasProcessingProvider=no
+experimental=True
+deprecated=False
+server=False
